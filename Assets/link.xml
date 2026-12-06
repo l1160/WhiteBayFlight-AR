@@ -1,0 +1,6 @@
+<linker>
+  <assembly fullname="EasyAR.Sense" ignoreIfMissing="1">
+    <type fullname="easyar.TargetController" preserve="all"/>
+    <type fullname="easyar.ImageTargetController" preserve="all"/>
+  </assembly>
+</linker>

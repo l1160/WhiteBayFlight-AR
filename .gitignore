@@ -1,0 +1,15 @@
+/EasyAR-License.local.txt
+
+/Library/
+/Temp/
+/Obj/
+/Logs/
+/UserSettings/
+/.vs/
+/Packages/*.tgz
+*.csproj
+*.sln
+*.user
+*.keystore
+*.jks
+/Builds/
